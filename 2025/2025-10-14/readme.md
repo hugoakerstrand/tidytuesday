@@ -1,0 +1,3 @@
+![](ggplot_4_0_layout.png)
+
+Alt-text: For this week's TidyTuesday, I wanted to explore the layout capabilities of [ggplot2 4.0.0](https://www.tidyverse.org/blog/2025/09/ggplot2-4-0-0/#facets). This version ships with a convenient way of controlling what data is visualized in each facet, which makes for a very nice way of **highlighting** specific groups against the backdrop of the complete data set. To test this, the plot describes the produce per capita (PPP) in the whole data set and uses `face_wrap()` to emphasize 1) data by continent and 2) the country (`Area`) with the most impressive increase over the time period.
